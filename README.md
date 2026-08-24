@@ -1,3 +1,5 @@
+
+
 # ICCardReadService
 IC读卡Windows服务  
 注意：目前只支持读取卡ID，其他功能请自行扩展。  
@@ -10,7 +12,7 @@ IC读卡Windows服务
          async:false,
          type:"get",
          dataType:"json",
-         url:"http://localhost:27813/read",
+         url:"http://localhost:27813/read/",
          success:function(data){
              var rs=eval(data);
              $("#iccardId").val(rs.cardId);
